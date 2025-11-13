@@ -1,0 +1,46 @@
+body {
+    background-image: url('../goku.png');
+    background-attachment: fixed;
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-color:indigo;
+    background-size: 30%;
+    font-family: cursive;
+}
+
+fieldset{
+    border: goldenrod 5px solid;
+}
+
+h2 {
+    text-align: center;
+    color:gold;
+    font-size: 30px;
+    background-color: darkmagenta;
+    border: gold 2px dotted ;
+}
+
+label, legend{
+    color: white
+}
+
+#Encremento{
+    color: white
+}
+
+input{
+    border-radius: 8px;
+    resize: none;
+}
+
+button{
+    padding: 18px;
+    text-align: center;
+    background-color: purple;
+    font-size: 18px;
+    border-radius: 8px;
+    color: white;
+    
+
+
+}

@@ -1,0 +1,76 @@
+#exemplo02{
+    resize: none;
+    padding: 12px;
+    background-color: lightblue;
+    color: blue;
+}
+#exeplo03 fieldset{
+    background-color: purple;
+    border-style: solid;
+    border-radius: 10px;
+    padding: 5px;
+    color: purple;
+    font-family: Verdana, Verdana, Geneva, Tahoma, sans-serif;    
+}
+
+#exeplo03 input, textarea, option{
+    color: blue;
+    font-size: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    resize: none;
+}
+
+h2, h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: darkred;
+}
+
+hr{
+    border: 2px solid darkred;
+    border-radius: 5px;
+}
+
+#exemplo01 input{
+    padding: 12px;
+    background-color: lightblue;
+    color: blue;
+}
+
+#exemplo01 button{
+    padding: 12px;
+    background-color:gold;
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+    border: 5px solid darkorchid;
+}
+
+#exemplo04 input{
+    margin: red;
+    padding: 15px;
+    font-size: 20px;
+    border:2px solid darkred;
+    cursor: pointer;
+}
+
+#exemplo04 input[type="submit"]{
+    border-radius: 15px;
+    background-color: black;
+}
+
+#exemplo05 legend{
+    font-size: 15px;
+    font-weight: bold;
+    color: darkblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
+
+#exemplo05 fieldset{
+    border: solid 5px darkgoldenrod;
+    font-size: 15px;
+    color: darkgreen;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+}
